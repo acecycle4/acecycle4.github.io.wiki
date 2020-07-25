@@ -13,5 +13,7 @@ We do focus on enabling scalable business growth and development by offering too
     <li>Database Management </li>
     <li> Cloud Computing </li>
     <li> Mobile Computing </li>
+    <li> Software Design and Testing </li>
     <li> Continous Delivery , and Integration </li>
+    
 </ul>
